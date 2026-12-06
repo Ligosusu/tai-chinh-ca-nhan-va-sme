@@ -1,4 +1,5 @@
 # Tài chính cá nhân và SME
+**English summary:** This repository is a practical Vietnamese-language handbook for individuals and small and medium-sized enterprises (SMEs) to record, plan, and review their finances. It is intended for learners, households, freelancers, and SME owners or operators. The existing chapters cover personal financial inventories, budgeting, tracking income and expenses, emergency funds, debt, SME cash flow, receivables and payables, break-even analysis, pricing, inventory, payroll, management reporting, risk, and financial workflows. The new advanced chapters (25–34) deepen cash-flow budgeting, runway and liquidity, reserve design, debt analysis, break-even and capacity-based pricing, receivables and payables operations, financial statement reading, sensitivity scenarios, and fraud controls. All examples are educational and illustrative, not personalized investment, credit, tax, legal, or professional advice.
 
 Bộ cẩm nang thực hành bằng tiếng Việt để ghi nhận, lập kế hoạch và rà soát tài chính cá nhân lẫn doanh nghiệp nhỏ và vừa (SME). Mỗi chủ đề là một tệp độc lập, có phần giải thích ứng dụng, công thức hoặc phương pháp (khi hữu ích), ví dụ số có đơn vị, bảng mẫu có thể sao chép vào spreadsheet, checklist và câu hỏi quyết định.
 
@@ -57,3 +58,18 @@ Các ví dụ dùng **đồng Việt Nam (đồng)** hoặc ghi rõ **triệu đ
 ## Trạng thái
 
 Bộ tài liệu viết mới, lưu cục bộ dưới dạng Markdown; không liên kết hay yêu cầu đồng bộ với dịch vụ bên ngoài. Có thể bổ sung ngày rà soát, người biên tập và quy trình phiên bản của riêng nhóm sử dụng.
+
+## Mục lục nâng cao
+
+### Quản trị dòng tiền, thanh khoản và quyết định tài chính
+
+25. [Lập ngân sách theo dòng tiền](25-lap-ngan-sach-theo-dong-tien.md) — Lập lịch thu/chi theo kỳ, phân biệt tiền thực với doanh thu và xử lý sai lệch.
+26. [Runway và thanh khoản](26-runway-va-thanh-khoan.md) — Ước tính thời gian tiền khả dụng theo burn, ngưỡng nội bộ và kịch bản dòng tiền.
+27. [Thiết kế quỹ dự phòng](27-thiet-ke-quy-du-phong.md) — Phân tầng quỹ theo sự kiện, quyền truy cập, quy tắc sử dụng và tái lập.
+28. [Phân tích cấu trúc nợ](28-phan-tich-cau-truc-no.md) — Đối chiếu hồ sơ, lịch trả, dòng tiền và các điểm cần xác minh trong nghĩa vụ nợ.
+29. [Hòa vốn, định giá và công suất](29-hoa-von-dinh-gia-va-cong-suat.md) — Kết nối biên đóng góp, chi phí, công suất và độ nhạy của giá bán.
+30. [Quản trị phải thu nâng cao](30-quan-tri-phai-thu-nang-cao.md) — Theo dõi vòng đời hóa đơn, tuổi nợ, xác nhận và dự báo tiền thu.
+31. [Quản trị phải trả và lịch thanh toán](31-quan-tri-phai-tra-va-lich-tien.md) — Kiểm soát chứng từ, phê duyệt, lịch chi và xác minh nhà cung cấp.
+32. [Đọc báo cáo tài chính thực hành](32-doc-bao-cao-tai-chinh-thuc-hanh.md) — Liên kết kết quả, bảng cân đối và dòng tiền bằng câu hỏi quản trị.
+33. [Phân tích kịch bản và độ nhạy](33-phan-tich-kich-ban-nhay-cam.md) — Thử biến số, kịch bản kết hợp, ngưỡng và hành động theo tín hiệu.
+34. [Kiểm soát gian lận tài chính](34-kiem-soat-gian-lan-tai-chinh.md) — Phòng ngừa, phát hiện, ứng phó và bảo toàn bằng chứng một cách an toàn.
